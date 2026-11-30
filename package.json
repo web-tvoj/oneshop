@@ -20,12 +20,12 @@
         "test:browser:framing": "node tests/Browser/framing.mjs"
     },
     "devDependencies": {
-        "@axe-core/playwright": "4.14.0",
-        "@tailwindcss/vite": "^4.0.0",
-        "laravel-vite-plugin": "^3.1",
-        "playwright": "1.64.1",
+        "@axe-core/playwright": "4.14.1",
+        "@tailwindcss/vite": "^4.3.5",
+        "laravel-vite-plugin": "^3.2",
+        "playwright": "1.65.1",
         "tailwindcss": "^4.0.0",
-        "vite": "^8.0.0"
+        "vite": "^8.4.0"
     },
     "engines": {
         "node": ">=24 <25"
